@@ -1,0 +1,191 @@
+[
+  {
+    "name": "Dvij Marriage Garden & Resort",
+    "category": "Hospitality",
+    "year": "2024",
+    "description": "A celebration of Indian traditions and French-inspired elegance, designed for memorable gatherings.",
+    "images": [
+      "assets/project-01-1.webp",
+      "assets/project-01-2.webp",
+      "assets/project-01-3.webp"
+    ],
+    "cover": "assets/project-01-1.webp"
+  },
+  {
+    "name": "Cygnett Collection KK Hotel",
+    "category": "Hospitality",
+    "year": "2024",
+    "description": "Refined hospitality spaces with dramatic lighting, contemporary geometry and thoughtful materiality.",
+    "images": [
+      "assets/project-02-1.webp",
+      "assets/project-02-2.webp",
+      "assets/project-02-3.webp"
+    ],
+    "cover": "assets/project-02-1.webp"
+  },
+  {
+    "name": "Hotel Vinayak",
+    "category": "Hospitality",
+    "year": "2025",
+    "description": "A contemporary urban hotel bringing together striking architectural rhythm and warm guest experiences.",
+    "images": [
+      "assets/project-03-1.webp",
+      "assets/project-03-2.webp",
+      "assets/project-03-3.webp"
+    ],
+    "cover": "assets/project-03-1.webp"
+  },
+  {
+    "name": "Cygnett Park BL",
+    "category": "Hospitality",
+    "year": "2024",
+    "description": "Classical exterior expression meets considered, contemporary guest interiors.",
+    "images": [
+      "assets/project-04-1.webp",
+      "assets/project-04-2.webp",
+      "assets/project-04-3.webp"
+    ],
+    "cover": "assets/project-04-1.webp"
+  },
+  {
+    "name": "Cygnett Style Ganga",
+    "category": "Hospitality",
+    "year": "",
+    "description": "A welcoming destination shaped by layered interiors, generous gathering spaces and architectural character.",
+    "images": [
+      "assets/project-05-1.webp",
+      "assets/project-05-2.webp",
+      "assets/project-05-3.webp",
+      "assets/project-05-4.webp",
+      "assets/project-05-5.webp"
+    ],
+    "cover": "assets/project-05-1.webp"
+  },
+  {
+    "name": "Heena Heritage Resort \u00b7 Kukas",
+    "category": "Heritage & Hospitality",
+    "year": "2023",
+    "description": "Rajasthani architectural character reimagined with elegant interiors and a sense of place.",
+    "images": [
+      "assets/project-06-1.webp",
+      "assets/project-06-2.webp",
+      "assets/project-06-3.webp",
+      "assets/project-06-4.webp"
+    ],
+    "cover": "assets/project-06-1.webp"
+  },
+  {
+    "name": "Dvij Inn",
+    "category": "Hospitality",
+    "year": "2024",
+    "description": "A contemporary hotel balancing strong exterior geometry with intimate, softly lit interiors.",
+    "images": [
+      "assets/project-07-1.webp",
+      "assets/project-07-2.webp",
+      "assets/project-07-3.webp"
+    ],
+    "cover": "assets/project-07-1.webp"
+  },
+  {
+    "name": "Cambridge Play School",
+    "category": "Institutional",
+    "year": "2024",
+    "description": "Joyful educational spaces with playful colour, daylight and inspiring learning environments.",
+    "images": [
+      "assets/project-08-1.webp",
+      "assets/project-08-2.webp",
+      "assets/project-08-3.webp"
+    ],
+    "cover": "assets/project-08-1.webp"
+  },
+  {
+    "name": "Vijay Shekhawat Residence",
+    "category": "Residential",
+    "year": "2024",
+    "description": "A multi-generational family home combining contemporary architecture with cultural detail.",
+    "images": [
+      "assets/project-09-1.webp",
+      "assets/project-09-2.webp",
+      "assets/project-09-3.webp"
+    ],
+    "cover": "assets/project-09-1.webp"
+  },
+  {
+    "name": "Ram Gopal Sharma Residence",
+    "category": "Residential",
+    "year": "2024",
+    "description": "A personal retreat with richly layered interiors and sophisticated living spaces.",
+    "images": [
+      "assets/project-10-1.webp",
+      "assets/project-10-2.webp",
+      "assets/project-10-3.webp"
+    ],
+    "cover": "assets/project-10-1.webp"
+  },
+  {
+    "name": "Sujay Garg Residence",
+    "category": "Residential",
+    "year": "2024",
+    "description": "Warm materials, sculptural forms and luxurious private living spaces.",
+    "images": [
+      "assets/project-11-1.webp",
+      "assets/project-11-2.webp",
+      "assets/project-11-3.webp"
+    ],
+    "cover": "assets/project-11-1.webp"
+  },
+  {
+    "name": "Pai Hills Resort \u00b7 Udaipur",
+    "category": "Master Planning",
+    "year": "2025",
+    "description": "An ambitious hillside resort concept combining destination hospitality with landscape-integrated planning.",
+    "images": [
+      "assets/project-12-1.webp"
+    ],
+    "cover": "assets/project-12-1.webp"
+  },
+  {
+    "name": "Mukundgarh Heritage Restoration",
+    "category": "Heritage",
+    "year": "",
+    "description": "Preserving the textures, courtyards and craftsmanship of a traditional Rajasthani haveli.",
+    "images": [
+      "assets/project-13-1.webp",
+      "assets/project-13-2.webp",
+      "assets/project-13-3.webp",
+      "assets/project-13-4.webp"
+    ],
+    "cover": "assets/project-13-1.webp"
+  },
+  {
+    "name": "Hotel at Shahpura",
+    "category": "Hospitality",
+    "year": "Ongoing",
+    "description": "A contemporary hotel concept with a graceful fa\u00e7ade and thoughtful guest arrival experience.",
+    "images": [
+      "assets/project-14-1.webp",
+      "assets/project-14-2.webp"
+    ],
+    "cover": "assets/project-14-1.webp"
+  },
+  {
+    "name": "Arya Samaj Ashram \u00b7 Jaipur",
+    "category": "Institutional",
+    "year": "Ongoing",
+    "description": "A civic landmark blending classical architectural gestures with contemporary usability.",
+    "images": [
+      "assets/project-15-1.webp"
+    ],
+    "cover": "assets/project-15-1.webp"
+  },
+  {
+    "name": "Vishnu Lata Residence",
+    "category": "Residential",
+    "year": "Ongoing",
+    "description": "A striking contemporary residence with layered volumes, rich materials and open terraces.",
+    "images": [
+      "assets/project-16-1.webp"
+    ],
+    "cover": "assets/project-16-1.webp"
+  }
+]
