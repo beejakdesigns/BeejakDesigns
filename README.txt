@@ -18,7 +18,7 @@ REVIEW BEFORE CLIENT LAUNCH
 - Confirm company name and all contact information.
 - Confirm permission to publish the photos and clients/projects shown in the company profile.
 - Confirm ongoing/completed status and naming with client, particularly 2025 projects.
-- Google Fonts and Instagram require internet; core site is otherwise hosted entirely from static files.
+- Google Fonts and Instagram require internet; core site is otherwise hosted entirely from static files..
 
 
 OCTOBER 2026 LOGO UPDATE
